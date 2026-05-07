@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoneyMap Help & Support</title>
+
+  <style>
+
+    body{
+      font-family: Arial;
+      background:#0f172a;
+      color:white;
+      padding:40px;
+    }
+
+    .container{
+      max-width:900px;
+      margin:auto;
+      background:#1e293b;
+      padding:30px;
+      border-radius:20px;
+    }
+
+    h1{
+      color:#60a5fa;
+      margin-bottom:20px;
+    }
+
+    .faq{
+      margin-bottom:15px;
+    }
+
+    .faq button{
+      width:100%;
+      padding:15px;
+      border:none;
+      background:#334155;
+      color:white;
+      text-align:left;
+      border-radius:10px;
+      cursor:pointer;
+      font-size:16px;
+    }
+
+    .faq-content{
+      display:none;
+      background:#0f172a;
+      padding:15px;
+      border-radius:0 0 10px 10px;
+    }
+
+  </style>
+
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Help & Support</h1>
+
+  <div class="faq">
+    <button onclick="toggleFaq(0)">
+      How do I add an expense?
+    </button>
+
+    <div class="faq-content">
+      Tap the + button and enter expense details.
+    </div>
+  </div>
+
+  <div class="faq">
+    <button onclick="toggleFaq(1)">
+      How does AI Advisor work?
+    </button>
+
+    <div class="faq-content">
+      Gemini AI analyzes your expenses and provides financial insights.
+    </div>
+  </div>
+
+  <div class="faq">
+    <button onclick="toggleFaq(2)">
+      Can I manage group expenses?
+    </button>
+
+    <div class="faq-content">
+      Yes. Create groups and split expenses with members.
+    </div>
+  </div>
+
+  <div class="faq">
+    <button onclick="toggleFaq(3)">
+      Contact Support
+    </button>
+
+    <div class="faq-content">
+      Email: yourmail@gmail.com
+    </div>
+  </div>
+
+</div>
+
+<script>
+
+function toggleFaq(index){
+
+  const items=document.querySelectorAll(".faq-content");
+
+  items[index].style.display=
+    items[index].style.display==="block"
+    ? "none"
+    : "block";
+}
+
+</script>
+
+</body>
+</html>
